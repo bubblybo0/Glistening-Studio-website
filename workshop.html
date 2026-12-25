@@ -89,7 +89,6 @@
           <li>💶 €55 per persoon, inclusief alle materialen en hapjes</li>
           <li>🥗 Vegetarische hapjes en drankjes. Heb je iets waar we rekening mee moeten houden? Laat het me even weten, dan houd ik daar rekening mee</li>
           <li>🎨 Alle niveaus welkom, geen ervaring nodig</li>
-          <li>👥 De workshop gaat door bij minimaal 4 deelnemers. Zijn er te weinig aanmeldingen? Dan laat ik je dat ruim op tijd weten en krijg je je geld terug.</li>
         </ul>
       </div>
       <div class="workshop-info-text">
@@ -111,7 +110,6 @@
             <li>💶 €55 per person, includes all materials and snacks</li>
             <li>🥗 Vegetarian snacks and drinks. Anything to keep in mind? Just let me know, and it'll be taken into account</li>
             <li>🎨 All skill levels welcome, no experience needed</li>
-            <li>👥 The workshop goes ahead with at least 4 participants. If there aren't enough sign-ups, I'll let you know in good time and you'll get a full refund.</li>
           </ul>
           <p>Any questions before you book? Feel free to email <a href="mailto:info@glisteningstudio.com">info@glisteningstudio.com</a>. Hope to meet you soon at the workshop!</p>
         </div>
@@ -201,6 +199,10 @@
             n.className = "booking-notice";
             n.textContent = "📅 Goed om te weten: boeken kan tot 48 uur voor de workshop. Daarna sluit de online verkoop, zodat ik alles goed voor je kan klaarzetten.";
             p.appendChild(n);
+            var m = document.createElement("p");
+            m.className = "booking-notice";
+            m.textContent = "👥 De workshop gaat door bij minimaal 4 deelnemers. Zijn er te weinig aanmeldingen? Dan laat ik je dat ruim op tijd weten en krijg je je geld terug.";
+            p.appendChild(m);
           });
         }
         // Handmatig op "vol" gezet in events.json? Dan meteen uitverkocht tonen.

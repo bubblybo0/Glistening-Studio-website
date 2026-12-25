@@ -89,7 +89,6 @@
           <li>💶 €55 per person, including all materials and snacks</li>
           <li>🥗 Vegetarian snacks and drinks. Anything to keep in mind? Just let me know, and it'll be taken into account</li>
           <li>🎨 All levels welcome, no experience needed</li>
-          <li>👥 The workshop goes ahead with at least 4 participants. If there aren't enough sign-ups, I'll let you know in good time and you'll get a full refund.</li>
         </ul>
       </div>
       <div class="workshop-info-text">
@@ -179,6 +178,10 @@
             n.className = "booking-notice";
             n.textContent = "📅 Good to know: you can book up to 48 hours before the workshop. After that online sales close, so I can get everything ready for you.";
             p.appendChild(n);
+            var m = document.createElement("p");
+            m.className = "booking-notice";
+            m.textContent = "👥 The workshop goes ahead with at least 4 participants. If there aren't enough sign-ups, I'll let you know in good time and you'll get a full refund.";
+            p.appendChild(m);
           });
         }
         // Manually set to "full" in events.json? Then show sold out right away.
